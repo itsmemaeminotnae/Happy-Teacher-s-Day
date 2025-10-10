@@ -1,0 +1,167 @@
+
+Body {
+ Background-color: #351515;
+}
+
+.body {
+ Display: flex;
+ Align-items: center;
+ Justify-content: center;
+ Margin-top: 100px;
+}
+
+H2 {
+ Animation: 1s blink linear infinite;
+ Display: flex;
+ Justify-content: center;
+}
+
+.birthdayCard {
+ Position: relative;
+ Width: 250px;
+ Height: 350px;
+ Cursor: pointer;
+ Transform-style: preserve-3d;
+ Transform: perspective(2500px);
+ Transition: 1s;
+}
+
+.cardFront {
+ Position: relative;
+ Background-color: #ffffff;
+ Width: 250px;
+ Height: 350px;
+ Overflow: hidden;
+ Transform-origin: left;
+ Box-shadow: inset 100px 20px 100px rgba(0, 0, 0, .2), 30px 0 50px rgba(0, 0, 0, 0.4);
+ Transition: .6s;
+}
+
+.happy {
+ Font-family: ChopinScript;
+ Text-align: center;
+ Font-size: 23px;
+ Margin: 30px;
+ Transition: .1s;
+}
+
+.image {
+    Text-align: center; 
+    Margin-top: 10px; 
+  }
+  
+  .image img {
+    Max-width: 100%; 
+    Width: 80%;
+    Height: auto; 
+    Border-radius: 50%; 
+    Border: 5px solid #48438b; 
+    Box-shadow: 0 0 10px rgba(0, 0, 0, 0.3); 
+  }
+  
+
+.cardInside {
+ Position: absolute;
+ Background-color: #fff;
+ Width: 250px;
+ Height: 350px;
+ z-index: -1;
+ left: 0;
+ top: 0;
+ box-shadow: inset 100px 20px 100px rgba(0, 0, 0, 0.2);
+}
+
+P {
+ Font-family: century gothic;
+ Margin: 3px 10px 10px 30px;
+ Color: #914545;
+ Text-align: justify;
+}
+
+.name {
+ Position: absolute;
+ Left: 150px;
+ Color: #333;
+ Text-decoration: underline;
+}
+
+.back {
+ Font-family: century gothic;
+ Color: #333;
+ Text-align: start;
+ Margin: 30px;
+ Font-size: 12px;
+
+}
+/* Add this CSS to your “style.css” file */
+#playButton {
+  Display: block;
+  Margin: 0 auto;
+  Padding: 10px 20px;
+  Background-color: #a05353; /* Blue background color */
+  Color: #fff; /* White text color */
+  Border: none;
+  Border-radius: 5px;
+  Cursor: pointer;
+  Font-size: 14px;
+}
+
+#playButton:hover {
+  Background-color: #884539; /* Darker blue color on hover */
+}
+
+.birthdayCard:hover {
+ Transform: perspective(2500px) rotate(5deg);
+ Box-shadow: inset 100px 20px 100px rgba(0, 0, 0, .2), 0 10px 100px rgba(0, 0, 0, 0.5);
+}
+
+.birthdayCard:hover .cardFront {
+ Transform: rotateY(-160deg);
+}
+
+.birthdayCard:hover .happy {
+ Visibility: hidden;
+}
+
+@keyframes blink {
+ 0% {
+  Color: white;
+ }
+
+ 20% {
+  Color: yellow;
+ }
+
+ 40% {
+  Color: greenyellow;
+ }
+
+ 60% {
+  Color: red;
+ }
+
+ 80% {
+  Color: hotpink;
+ }
+
+ 100% {
+  Color: blue;
+ }
+}
+Footer{
+ Font-size: 10px;
+ Color: white;
+ Position: absolute;
+ Bottom: 0px;
+}
+Footer a{
+ Color: white;
+}
+
+
+
+
+
+
+
+
