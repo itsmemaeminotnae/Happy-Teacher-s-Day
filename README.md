@@ -1,6 +1,9 @@
 # Teacher's Day Greeting Card
 
+
 A creative digital card made using HTML and CSS to celebrate and appreciate teachers on Teachers’ Day. This project blends meaningful messages and stylish visuals to convey gratitude and admiration in a modern and engaging way.
+
+
 
 🎉 Teachers’ Day Message Card
 
@@ -21,9 +24,12 @@ An interactive digital greeting card built with HTML, CSS, and JavaScript to cel
 
 
 
+
 🔎 Technologies Used
 
 HTML5 – Card structure; CSS3 – For Styling
+
+
 
 
 
@@ -35,6 +41,7 @@ I hope you enjoy your card animations and message.
 
 
 
+
 Customization
 
 Edit index.html → Update messages or add new sections.
@@ -43,11 +50,13 @@ Edit style.css → Change colors, fonts, and layout.
 
 
 
+
 Use Case
 
 Students greeting their teachers digitally.
 Schools sharing online Teachers’ Day cards.
 Beginners learning HTML and CSS through a creative project.
+
 
 
 
