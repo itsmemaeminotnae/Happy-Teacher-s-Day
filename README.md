@@ -36,7 +36,7 @@ HTML5 – Card structure; CSS3 – For Styling
 🤔 How to Use
 
 Open the live site:
-👉 
+👉 https://itsmemaeminotnae.github.io/Teachers-Day-Greetings-Card/
 I hope you enjoy your card animations and message.
 
 
